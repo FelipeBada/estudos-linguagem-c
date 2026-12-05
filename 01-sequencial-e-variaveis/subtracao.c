@@ -16,6 +16,6 @@ int main(){
    
    subtracao = num1 - num2 - num3;
    
-        printf("A subtracao e: %f" , subtracao);
+        printf("O resultado e: %f" , subtracao);
 
 }
