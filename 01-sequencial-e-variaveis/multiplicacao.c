@@ -3,19 +3,18 @@
 
 int main(){
 	
-   float num1, num2, num3, multiplicacao;
+   int num1, num2, prod;
    
         printf("Informe o primeiro numero: ");
-        scanf("%f" , &num1);
+        scanf("%d" , &num1);
    
         printf("Informe o segundo numero: ");
-        scanf("%f" , &num2);
+        scanf("%d" , &num2);
    
-        printf("Informe o terceiro numero: ");
-        scanf("%f" , &num3);
+   prod = num1 * num2;
    
-   multiplicacao = num1 * num2 * num3;
-   
-        printf("O resultado e: %f" , multiplicacao);
+        printf("O produto entre os numeros %d e %d: %d" , num1, num2, prod);
+
+return 0;
 
 }
