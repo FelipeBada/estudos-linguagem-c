@@ -15,6 +15,8 @@ Os códigos estão organizados por tópicos de aprendizado para facilitar a cons
 * 📁 *03-estruturas-de-repeticao/* — Laços de repetição contados e condicionais (for, while, do-while).
 * 📁 *04-vetores-e-matrizes/* — Manipulação de arrays unidimensionais e bidimensionais (em breve).
 * 📁 *05-funcoes-e-ponteiros/* — Modularização de código e gerenciamento básico de memória (em breve).
+* 📁 *06-projetos-praticos/* — Aplicações completas integrando múltiplos conceitos (operadores matemáticos, estruturas de decisão, repetição e validação de entradas).
+
 
 ---
 
